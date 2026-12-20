@@ -1,0 +1,13 @@
+# C++
+cpp/build/
+cpp/out/
+cpp/.vs/
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+*.pyc
+# outputs
+*.png
+*.csv

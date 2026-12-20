@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sattrack"
+version = "0.1.0"
+description = "Satellite tracking from ephemeris (TLE) data: propagation, frames, look angles, passes"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []   # core is pure standard library
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+validate = ["sgp4>=2.20"]       # reference SGP4 for cross-checks
+plot = ["matplotlib>=3.5"]
+
+[project.scripts]
+sattrack = "sattrack.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
